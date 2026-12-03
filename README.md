@@ -1,6 +1,6 @@
 # Online Class on Network Covert Channels, Network Information Hiding, and Steganography
 
-Version: 2.1.7
+Version: 2.1.8
 
 ## Author
 Prof. Dr. Steffen Wendzel, [personal website](https://www.wendzel.de),\
@@ -12,8 +12,6 @@ Steffen Wendzel: *Online Class on Network Covert Channels, Network Information H
 
 ## Introduction
 This is an open online course on network information hiding and network steganography. The course contains video material and slides of a class that I teach at different universities. I updated the content over the years and will continue to do so.
-
-Please note that quite some content of this class is based on the book W. Mazurczyk, S. Wendzel, S. Zander, A. Houmansadr, K. Szczypiorski: [Information Hiding in Communication Networks](https://ieeexplore.ieee.org/book/7434879), WILEY-IEEE, 2016. If you are an IEEE member, you should be able to download the book for free.
 
 [*YouTube Playlist for this Class*](https://www.youtube.com/watch?v=7YXXrbTah_s&list=PLlCWln7xuottidcUEsfqhXeV9fhIbkJ4s)
 
@@ -252,6 +250,9 @@ Congratulations, you made it through the whole class! **Now it is time for the f
 ___
 
 ### Changelog
+
+- v. 2.1.8, 2026-12-03
+	- Fixed slide on "Distributed Hiding Methods" in Chapter 6. Also extended Chapter 6 a bit (now mentioning StegoTorus, Tor extensions, Domain Fronting with meek).
 
 - v. 2.1.7, 2026-11-04
 	- Added video on covert channel amplification
