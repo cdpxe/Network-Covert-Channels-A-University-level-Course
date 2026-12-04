@@ -1,6 +1,6 @@
 # Online Class on Network Covert Channels, Network Information Hiding, and Steganography
 
-Version: 2.1.8
+Version: 2.1.9
 
 ## Author
 Prof. Dr. Steffen Wendzel, [personal website](https://www.wendzel.de),\
@@ -250,6 +250,10 @@ Congratulations, you made it through the whole class! **Now it is time for the f
 ___
 
 ### Changelog
+
+- v. 2.1.9, 2026-12-04
+	- Minor link and wording fixes in Chapters 5 and 9.
+
 
 - v. 2.1.8, 2026-12-03
 	- Fixed slide on "Distributed Hiding Methods" in Chapter 6. Also extended Chapter 6 a bit (now mentioning StegoTorus, Tor extensions, Domain Fronting with meek).
