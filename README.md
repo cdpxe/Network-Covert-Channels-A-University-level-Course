@@ -1,6 +1,6 @@
 # Online Class on Network Covert Channels, Network Information Hiding, and Steganography
 
-Version: 2.1.9
+Version: 2.1.10
 
 ## Author
 Prof. Dr. Steffen Wendzel, [personal website](https://www.wendzel.de),\
@@ -250,6 +250,9 @@ Congratulations, you made it through the whole class! **Now it is time for the f
 ___
 
 ### Changelog
+
+- v. 2.1.10, 2026-12-07
+	- Change design to Ulm template for Chapter 1, including some very minor content modifications.
 
 - v. 2.1.9, 2026-12-04
 	- Minor link and wording fixes in Chapters 5 and 9.
