@@ -15,7 +15,7 @@ This is an open online course on network information hiding and network steganog
 
 [*YouTube Playlist for this Class*](https://www.youtube.com/watch?v=7YXXrbTah_s&list=PLlCWln7xuottidcUEsfqhXeV9fhIbkJ4s)
 
-[*List of my own Network Steganography Tools*](https://github.com/cdpxe/NetworkCovertChannels)
+[*List of my own Network Covert Channel Tools*](https://github.com/cdpxe/NetworkCovertChannels)
 
 
 ### Chapter 1 - Introduction to steganography and covert channels
